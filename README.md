@@ -99,8 +99,6 @@ python server_support_with_postprocess.py
 | 피에조 부저 | 소리 | `soundup`, `sounddown` |
 | 스텝모터 | 블라인드 | `blindup`, `blinddown` |
 
-<!-- TODO: 소리(soundup/sounddown) 출력 기기가 피에조 부저가 맞는지 확인 필요 -->
-
 동작 흐름은 다음과 같습니다.
 
 ```
